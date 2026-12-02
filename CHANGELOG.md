@@ -1,14 +1,11 @@
 # Changelog
 
-## Version 2.0.0 - date YYYY-MM-DD
-
-There is no 1.x release. 2.0.0 follows 0.3.
+## Version 1.0.0 - date YYYY-MM-DD
 
 ### Added
 
-* Support for PHP 8.6
 * `psr/container` as a direct requirement
-* Documentation in `docs/book/v2`, with an upgrade guide from 0.x
+* Documentation in `docs/book/v1`, with an upgrade guide from 0.x
 * Tests for `XOauthTokenProviderService` and `XOauth2OutlookAuthenticator`
 
 ### Changed
@@ -20,7 +17,6 @@ There is no 1.x release. 2.0.0 follows 0.3.
 * The token cache file has mode 0600 and is replaced in one step
 * The token request has a connect timeout of 10 seconds and a total timeout of 30 seconds
 * PHPStan level 8
-* PHPUnit 12
 
 ### Deprecated
 
@@ -28,7 +24,6 @@ There is no 1.x release. 2.0.0 follows 0.3.
 
 ### Removed
 
-* Support for PHP 8.2
 * `laminas/laminas-servicemanager` as a requirement
 * `DelegatorFactoryInterface` from `DotMailServiceDelegator`
 * The `Symfony\Component\Mailer\Transport\Smtp\EsmtpTransportFactory` registration in `ConfigProvider`
@@ -40,6 +35,29 @@ There is no 1.x release. 2.0.0 follows 0.3.
 * The delegator required the `xoauth2_outlook` configuration for non-ESMTP transports
 * A failed cache write was ignored
 * The README configuration for `transport` and `tls`
+
+## Version 0.4 - date 2026-12-02
+
+### Added
+
+* Support for PHP 8.6
+
+### Changed
+
+* PHPUnit 12
+* The tests use stubs in place of mocks without expectations
+
+### Deprecated
+
+* Nothing
+
+### Removed
+
+* Support for PHP 8.2
+
+### Fixed
+
+* Nothing
 
 ## Version 0.3 - date 2025-11-03
 

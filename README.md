@@ -6,26 +6,26 @@ Dotkernel's Microsoft Outlook ESMTP email service, implementing the `client cred
 
 ## Versions
 
-| Branch | Release | Status                                 | PHP        |
-|--------|---------|----------------------------------------|------------|
-| 2.0    | 2.x     | Active                                 | 8.3 to 8.6 |
-| master | 0.x     | Not supported. There is no 1.x release | 8.2 to 8.5 |
+| Branch | Release | Status              | PHP        |
+|--------|---------|---------------------|------------|
+| 1.x    | 1.x     | Active              | 8.3 to 8.6 |
+| 0.x    | 0.x     | Security fixes only | 8.3 to 8.6 |
 
-To upgrade from 0.x, read [Upgrading from 0.x](https://github.com/dotkernel/dot-mail-outlook/blob/2.0/docs/book/v2/upgrading.md).
+To upgrade from 0.x, read [Upgrading from 0.x](https://github.com/dotkernel/dot-mail-outlook/blob/1.x/docs/book/v1/upgrading.md).
 
 ## Badges
 
 ![OSS Lifecycle](https://img.shields.io/osslifecycle/dotkernel/dot-mail-outlook)
-![PHP from Packagist (specify version)](https://img.shields.io/packagist/php-v/dotkernel/dot-mail-outlook/dev-2.0)
+![PHP from Packagist (specify version)](https://img.shields.io/packagist/php-v/dotkernel/dot-mail-outlook/1.0.0)
 
 [![GitHub issues](https://img.shields.io/github/issues/dotkernel/dot-mail-outlook)](https://github.com/dotkernel/dot-mail-outlook/issues)
 [![GitHub forks](https://img.shields.io/github/forks/dotkernel/dot-mail-outlook)](https://github.com/dotkernel/dot-mail-outlook/network)
 [![GitHub stars](https://img.shields.io/github/stars/dotkernel/dot-mail-outlook)](https://github.com/dotkernel/dot-mail-outlook/stargazers)
-[![GitHub license](https://img.shields.io/github/license/dotkernel/dot-mail-outlook)](https://github.com/dotkernel/dot-mail-outlook/blob/2.0/LICENSE.md)
+[![GitHub license](https://img.shields.io/github/license/dotkernel/dot-mail-outlook)](https://github.com/dotkernel/dot-mail-outlook/blob/1.x/LICENSE.md)
 
-[![Build Static](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/continuous-integration.yml/badge.svg?branch=2.0)](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/continuous-integration.yml)
+[![Build Static](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/continuous-integration.yml/badge.svg?branch=1.x)](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/continuous-integration.yml)
 [![codecov](https://codecov.io/gh/dotkernel/dot-mail-outlook/graph/badge.svg?token=TiXewEbffE)](https://codecov.io/gh/dotkernel/dot-mail-outlook)
-[![PHPStan](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/static-analysis.yml/badge.svg?branch=2.0)](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/static-analysis.yml)
+[![PHPStan](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/static-analysis.yml/badge.svg?branch=1.x)](https://github.com/dotkernel/dot-mail-outlook/actions/workflows/static-analysis.yml)
 
 ## Installation
 
@@ -95,4 +95,4 @@ To allow generating the bearer token in the background, without a user input req
 
 ## Documentation
 
-Read the full documentation in [docs/book/v2](https://github.com/dotkernel/dot-mail-outlook/tree/2.0/docs/book/v2).
+Read the full documentation in [docs/book/v1](https://github.com/dotkernel/dot-mail-outlook/tree/1.x/docs/book/v1).

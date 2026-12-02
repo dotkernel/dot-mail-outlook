@@ -30,10 +30,10 @@
   "require": {
     "ext-curl": "*",
     "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
-    "dotkernel/dot-dependency-injection": "^1.2.0",
+    "dotkernel/dot-dependency-injection": "^1.2.0 || ^2.0.0",
     "dotkernel/dot-mail": "^5.1.5",
     "psr/container": "^1.1 || ^2.0",
-    "symfony/mailer": "^v7.1.6"
+    "symfony/mailer": "^v7.4.24 || ^v8.1.12"
   },
   "require-dev": {
     "laminas/laminas-coding-standard": "^3.1.0",
