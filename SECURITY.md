@@ -2,9 +2,10 @@
 
 ## Supported Versions
 
-| Version | Supported          | PHP Version                                                                                                           |
-|---------|--------------------|-----------------------------------------------------------------------------------------------------------------------|
-| 1.x     | :white_check_mark: | ![PHP from Packagist (specify version)](https://img.shields.io/packagist/php-v/dotkernel/dot-mail-outlook/dev-master) |
+| Version | Supported           | PHP Version                                                                                                      |
+|---------|---------------------|------------------------------------------------------------------------------------------------------------------|
+| 1.x     | :white_check_mark:  | ![PHP from Packagist (specify version)](https://img.shields.io/packagist/php-v/dotkernel/dot-mail-outlook/1.0.0) |
+| 0.x     | Security fixes only | ![PHP from Packagist (specify version)](https://img.shields.io/packagist/php-v/dotkernel/dot-mail-outlook/0.4)   |
 
 ## Reporting Potential Security Issues
 
